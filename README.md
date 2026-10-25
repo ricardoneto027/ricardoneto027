@@ -10,22 +10,20 @@
 ### 🚀 Sobre mim
 
 Profissional em transição estruturada para **Quality Assurance (QA)**, com formação técnica no bootcamp da **TripleTen** e background em **Design Gráfico** (Frequência da Licenciatura em Design e Produção Gráfica, ISEC) - uma área que reforça a atenção ao detalhe visual e à validação de interfaces.
-
+ 
 Sou autónomo por natureza: gosto de resolver problemas pela minha própria iniciativa e de procurar conhecimento sem depender de indicações constantes.
-
-- 🔭 **Bootcamp de Analista de QA** na TripleTen (02/2026 – 08/2026) concluído com sucesso, com nota máxima no projeto final
-- 🐾 **Programa de Aceleração de Carreira (PAC)** da TripleTen (08/2026 – 10/2026), com um caso de estudo de QA completo sobre o Spring PetClinic: do Test Plan à integração contínua
+ 
+- 🔭 **Bootcamp de Analista de QA** na TripleTen (03/2026 – 08/2026) concluído com sucesso, com nota máxima no projeto final
+- 🐾 **Programa de Aceleração de Carreira (PAC)** da TripleTen (09/2026 – 10/2026), com um caso de estudo de QA completo sobre o Spring PetClinic: do Test Plan à integração contínua
 - 🔎 **Em candidatura ativa** a vagas de QA Analyst / QA Engineer júnior em Lisboa
 - 🧪 Experiência prática em **test analysis, test design, testes manuais, testes de API, integridade de dados, automação de testes e CI/CD**
 - 💬 Report estruturado de bugs em **Jira** com gestão de testes no **AIO Tests**, testes de API em **Postman** e **Newman**, consultas **SQL** com PostgreSQL, automação de UI com **Playwright** e **Selenium** (Python + Pytest, Page Object Model), pipelines em **GitHub Actions** e ambientes em **Docker**
 - 🎯 Diferencial: background em Design Gráfico aplicado à validação visual (UI/UX testing) e documentação funcional clara
 - 🌱 Próximos passos:
-  - Certificação **ISTQB Foundation Level** nos próximos meses
-  - Ganhar mais prática em automação de testes e aprender JavaScript e TypeScript e Cypress, aprofundar Python e Playwright
-  - Testes de performance com **JMeter** e **k6**
-  - Testes de segurança e uma certificação em cibersegurança
-  - BDD com **Cucumber** e **Gherkin**
-  - Outras ferramentas de CI/CD (GitLab, Jenkins, Azure DevOps) e certificação **Azure Fundamentals (AZ-900)**
+  - **Agora:** certificação **ISTQB Foundation Level (CTFL)** nos próximos meses, **Python** com o CS50P de Harvard e **Playwright** com o caminho da Test Automation University, sem largar as bases de QA manual, Agile, APIs e Git
+  - **A seguir:** caminhos de Python e DevOps da Test Automation University, Playwright avançado, **Katalon**, testes de performance com **JMeter**, SQL e testes de segurança, **Azure DevOps** e certificação **GitHub Foundations (GH-900)**
+  - **Depois:** **Jenkins**, certificação **GitHub Actions (GH-200)** e **Azure Fundamentals (AZ-900)**
+  - **Longo prazo:** JavaScript e **Cypress**, Java ou C#, mobile com **Appium**, BDD com **Cucumber** e **Gherkin**, performance avançada com **k6**, GitLab CI/CD e IA aplicada a QA
 - 📍 Baseado em Lisboa, Portugal · disponível para regime remoto ou híbrido
 
 ---
@@ -58,10 +56,10 @@ Testes Manuais · Testes de Regressão · Testes Funcionais · Smoke Testing · 
 |---|---|---|
 | 🐾 **[Spring PetClinic – Caso de Estudo de QA (PAC)](https://github.com/ricardoneto027/spring-petclinic-qa-case-study)** | Caso de estudo de QA de ponta a ponta sobre uma aplicação real (frontend Angular, API REST em Spring Boot e PostgreSQL). Test Plan e Test Design com técnicas ISTQB (82 condições, 106 casos de teste), execução manual e 29 bugs documentados no Jira, 2 deles críticos. Suite de API com 74 pedidos corrida com a segurança ligada e desligada, verificações de integridade de dados em SQL e automação de UI com Playwright + Pytest (Page Object Model). Ambiente em Docker e 2 pipelines no GitHub Actions com baseline de falhas conhecidas, que só falham perante regressões novas. | Playwright, Pytest, Postman, Newman, PostgreSQL, Docker, GitHub Actions, Jira, AIO Tests |
 | 🛴 **[Urban Scooter – Testes Web, Mobile e API (Projeto Final)](https://github.com/ricardoneto027/qa-urban-scooter-final-project)** | Projeto final do bootcamp: 126 casos de teste desenhados cobrindo interface web (cross-browser, particionamento em classes de equivalência e valores-limite), app mobile (Android) e backend/API (Postman + validação em PostgreSQL). 20 bugs documentados no Jira, com destaque para falhas de validação de dados nos endpoints de criação de entregadores. | Testes manuais, Postman, Jira, Android Studio, PostgreSQL, Figma |
-| 🚕 **[Urban Routes – Testes Funcionais Web](https://github.com/ricardoneto027/tripleten-qa-projects/tree/main/sprint-3-urban-routes)** | Checklists e casos de teste para reserva, locação e pagamento em 2 browsers/resoluções distintas. 32 bugs documentados no Jira, incluindo falha crítica que impedia cancelar uma corrida - relatório final recomendou não lançar a versão testada. | Testes manuais, Jira, Chrome, Firefox |
-| 🛒 **[Urban Grocers – Testes de API REST](https://github.com/ricardoneto027/tripleten-qa-projects/tree/main/sprint-4-urban-grocers-api)** | 21 casos de teste para 2 endpoints REST, com técnicas de valores-limite e classes de equivalência. 7 bugs documentados no Jira com rastreabilidade completa; collection Postman exportada para o GitHub. | Postman, Jira, GitHub |
-| 🐧 **[Urban Routes – Linux, SSH e SQL](https://github.com/ricardoneto027/tripleten-qa-projects/tree/main/sprint-6-linux-sql)** | Análise de logs via SSH com `grep`, isolando erros 400/500. Consultas SQL sobre base de dados PostgreSQL de táxis de Chicago, identificando discrepância crítica: apenas 5.529 dos 10.550 táxis planeados disponíveis. | Linux, SSH, PostgreSQL, SQL |
 | 🤖 **[Urban Routes – Automação End-to-End com Selenium](https://github.com/ricardoneto027/tripleten-qa-projects/tree/main/sprint-8-automation-selenium)** | Suite de automação em Python cobrindo o fluxo completo de reserva de viagem: definição de rota, seleção de plano, preenchimento de telefone e cartão, comentário para o motorista e pedidos adicionais. Estrutura de dados de teste, helpers e classe `TestUrbanRoutes` com Pytest + Selenium WebDriver. | Python, Pytest, Selenium WebDriver, PyCharm |
+| 🐧 **[Urban Routes – Linux, SSH e SQL](https://github.com/ricardoneto027/tripleten-qa-projects/tree/main/sprint-6-linux-sql)** | Análise de logs via SSH com `grep`, isolando erros 400/500. Consultas SQL sobre base de dados PostgreSQL de táxis de Chicago, identificando discrepância crítica: apenas 5.529 dos 10.550 táxis planeados disponíveis. | Linux, SSH, PostgreSQL, SQL |
+| 🛒 **[Urban Grocers – Testes de API REST](https://github.com/ricardoneto027/tripleten-qa-projects/tree/main/sprint-4-urban-grocers-api)** | 21 casos de teste para 2 endpoints REST, com técnicas de valores-limite e classes de equivalência. 7 bugs documentados no Jira com rastreabilidade completa; collection Postman exportada para o GitHub. | Postman, Jira, GitHub |
+| 🚕 **[Urban Routes – Testes Funcionais Web](https://github.com/ricardoneto027/tripleten-qa-projects/tree/main/sprint-3-urban-routes)** | Checklists e casos de teste para reserva, locação e pagamento em 2 browsers/resoluções distintas. 32 bugs documentados no Jira, incluindo falha crítica que impedia cancelar uma corrida - relatório final recomendou não lançar a versão testada. | Testes manuais, Jira, Chrome, Firefox |
  
 ---
 
