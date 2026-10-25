@@ -31,18 +31,18 @@ Sou autónomo por natureza: gosto de resolver problemas pela minha própria inic
 ### 🧰 Stack & Ferramentas
 
 **QA & Testing**
-Testes Manuais · Testes de Regressão · Testes Funcionais · Smoke Testing · Testes de Aceitação (UAT) · Testes de API · Testes de Autorização · Testes de Integridade de Dados · Automação de Testes (Playwright, Selenium) · Page Object Model · CI/CD · Bug Tracking · Bug Reporting · Test Cases · Técnicas ISTQB · STLC · SDLC
+Testes Manuais · Testes de Regressão · Testes Funcionais · Smoke Testing · Testes de Aceitação (UAT) · Testes de API · Testes de Autorização · Testes de Integridade de Dados · Automação de Testes (Playwright, Selenium) · Page Object Model (POM) · CI/CD · Bug Tracking · Bug Reporting · Test Cases · Técnicas ISTQB · STLC · SDLC
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,pycharm,selenium,vscode,postgres,postman,docker,githubactions,html,css,git,github,linux,apple,windows,androidstudio,figma,ps,ai" />
 </p>
 
 <p align="left">
+  <img src="https://img.shields.io/badge/AIO_Tests-2C3E50?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" />
   <img src="https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" />
-  <img src="https://img.shields.io/badge/AIO_Tests-2C3E50?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" />
 </p>
 
