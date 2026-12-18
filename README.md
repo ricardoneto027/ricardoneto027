@@ -19,11 +19,10 @@ Sou autónomo por natureza: gosto de resolver problemas pela minha própria inic
 - 🧪 Experiência prática em **test analysis, test design, testes manuais, testes de API, integridade de dados, automação de testes e CI/CD**
 - 💬 Report estruturado de bugs em **Jira** com gestão de testes no **AIO Tests**, testes de API em **Postman** e **Newman**, consultas **SQL** com PostgreSQL, automação de UI com **Playwright** e **Selenium** (Python + Pytest, Page Object Model), pipelines em **GitHub Actions** e ambientes em **Docker**
 - 🎯 Diferencial: background em Design Gráfico aplicado à validação visual (UI/UX testing) e documentação funcional clara
-- 🌱 Próximos passos:
-  - **Agora:** certificação **ISTQB Foundation Level (CTFL)** nos próximos meses, **Python** com o CS50P de Harvard e **Playwright** com o caminho da Test Automation University, sem largar as bases de QA manual, Agile, APIs e Git
-  - **A seguir:** caminhos de Python e DevOps da Test Automation University, Playwright avançado, **Katalon**, testes de performance com **JMeter**, SQL e testes de segurança, **Azure DevOps** e certificação **GitHub Foundations (GH-900)**
-  - **Depois:** **Jenkins**, certificação **GitHub Actions (GH-200)** e **Azure Fundamentals (AZ-900)**
-  - **Longo prazo:** JavaScript e **Cypress**, Java ou C#, mobile com **Appium**, BDD com **Cucumber** e **Gherkin**, performance avançada com **k6**, GitLab CI/CD e IA aplicada a QA
+* 🌱 Próximos passos:
+   * Agora: certificação ISTQB Foundation Level e Python com o CS50P de Harvard, consolidando as bases de QA manual, APIs e Git
+   * A seguir: automação com JavaScript e TypeScript, aprofundando o Playwright, e testes de performance e segurança
+   * Mais à frente: BDD, Cypress e DevOps/CI-CD
 - 📍 Baseado em Lisboa, Portugal · disponível para regime remoto ou híbrido
 
 ---
